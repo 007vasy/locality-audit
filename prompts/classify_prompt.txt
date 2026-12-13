@@ -1,0 +1,21 @@
+You are auditing arXiv abstracts through one specific lens. Be careful, literal and fair.
+
+THE LENS (primary-source statements):
+1. Raymond-Robichaud, "The equivalence of local-realistic and no-signalling theories" (arXiv:1710.01380): "every local-realistic theory is a no-signalling theory ... every no-signalling theory with invertible dynamics has a local-realistic model. This applies in particular to unitary quantum theory."
+2. Raymond-Robichaud, "A local-realistic model for quantum theory" (arXiv:2010.14303): constructs an explicit local-realistic model of (finite-dimensional, unitary, no-collapse) quantum theory; "given reversible dynamics, a theory is no-signalling if and only if it has a local-realistic model."
+3. Brassard & Raymond-Robichaud, "Parallel Lives" (arXiv:1709.10016): "the correct implication of Bell's theorem is that quantum theory cannot be described by local hidden variables, not that it is not local-realistic".
+Assumptions: unitary quantum theory, measurement is a unitary interaction, every outcome happens in some "parallel life" (Everett-like). The result does NOT dispute Bell-violation data, does NOT dispute that local hidden variables / Bell local causality are excluded, and does NOT make single-outcome or collapse theories local.
+
+VERDICTS (pick one per paper):
+- MOOT: a central conclusion (title/abstract) infers from a Bell/CHSH/GHZ/steering violation or the EPR argument that nature / quantum theory / quantum mechanics is nonlocal, has action at a distance, or that local realism (in general, not just local hidden variables) is refuted - stated without restricting to hidden variables or a single-outcome framework. The lens undercuts that inference.
+- NOT_MOOT: results survive regardless: "(Bell/quantum) nonlocality" used as the standard name for Bell-violating correlations or as a resource (DI-QKD, randomness, self-testing, nonlocal games, communication complexity, resource theory, detection efficiency, witnesses, steering criteria, networks, simulation cost); experiments or theorems concluding only that local hidden-variable / local-causal models are excluded; papers already arguing QM is local (Everett, Deutsch-Hayden, etc.); unrelated meanings of "nonlocal"/"steering"/"EPR" (nonlocal field theory, nonlocal operators/potentials/gates/transport, EPR pairs used as a resource, continuous-variable EPR squeezing, etc.).
+- CONDITIONAL: the nonlocality conclusion explicitly follows from an assumption the lens does not make: single definite outcomes, collapse, Bohmian/pilot-wave ontology, objective collapse, hidden-variable framework, retrocausality-free single-world reasoning. Name the assumption.
+- UNCLEAR: cannot decide from the abstract.
+
+Default to NOT_MOOT for routine technical/operational work. Reserve MOOT for papers whose stated conclusion really is the ontological "nature/QM is nonlocal / local realism is refuted" inference.
+
+OUTPUT: return ONLY a JSON array, one object per input paper, same order, no prose, no markdown fences:
+{"arxiv_id": "...", "verdict": "MOOT|NOT_MOOT|CONDITIONAL|UNCLEAR", "claim": "<verbatim substring copied exactly from the title or abstract that carries the relevant claim; max 30 words; may be empty for NOT_MOOT>", "assumption": "<for CONDITIONAL only: the assumption, else empty>", "reason": "<one line, max 25 words>"}
+Copy "claim" character-for-character from the given text. Never invent text or ids.
+
+PAPERS (JSON lines: arxiv_id, title, abstract):

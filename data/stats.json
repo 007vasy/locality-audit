@@ -1,0 +1,24 @@
+{
+ "corpus": 18707,
+ "by_verdict": {
+  "NOT_MOOT": 18442,
+  "MOOT": 124,
+  "CONDITIONAL": 101,
+  "UNCLEAR": 40
+ },
+ "by_stage": {
+  "llm": 5872,
+  "rule": 12835
+ },
+ "llm_by_verdict": {
+  "NOT_MOOT": 5607,
+  "MOOT": 124,
+  "CONDITIONAL": 101,
+  "UNCLEAR": 40
+ },
+ "quotes_dropped_not_verbatim": 0,
+ "moot_kind": {
+  "substantive": 89,
+  "wording": 35
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "borderline": {
+  "0911.0770": "Borderline: 'impossibility of local elements of reality' uses local realism in the LHV sense; NOT_MOOT acceptable.",
+  "quant-ph/0311182": "Borderline: title says 'do not allow local realistic description' (LHV sense); NOT_MOOT acceptable.",
+  "hep-th/0003005": "Borderline: nonlocality attributed to hidden-variable theories; NOT_MOOT or CONDITIONAL."
+ },
+ "topMoot": [
+  [
+   "1511.03190",
+   "MOOT",
+   "Agree (wording: 'local realism' used in Bell's LHV sense; data stand)."
+  ],
+  [
+   "1511.03189",
+   "MOOT",
+   "Agree (wording: rejects 'local realism'; data stand)."
+  ],
+  [
+   "1611.04604",
+   "MOOT",
+   "Agree (wording)."
+  ],
+  [
+   "0811.3129",
+   "MOOT",
+   "Agree (wording)."
+  ],
+  [
+   "0704.2529",
+   "MOOT",
+   "Agree: 'local realistic theories untenable' is the inference the lens undercuts."
+  ],
+  [
+   "1805.04431",
+   "MOOT",
+   "Agree (wording)."
+  ],
+  [
+   "1611.06985",
+   "MOOT",
+   "Agree: restates Bell's theorem as excluding all local-realist theories."
+  ],
+  [
+   "quant-ph/0302137",
+   "MOOT",
+   "Agree (wording)."
+  ],
+  [
+   "1808.05966",
+   "MOOT",
+   "Agree, borderline: constrains local-realist freedom-of-choice models."
+  ],
+  [
+   "1508.05949",
+   "NOT_MOOT",
+   "Disagree: 'rules out large classes of local realist theories' is consistent with the lens (only LHV class excluded)."
+  ],
+  [
+   "1412.7790",
+   "MOOT",
+   "Agree: 'verify Einstein's spooky action'."
+  ],
+  [
+   "1209.4191",
+   "MOOT",
+   "Agree: 'manifest the non-locality of quantum mechanics in spacetime'."
+  ],
+  [
+   "quant-ph/0502085",
+   "MOOT",
+   "Agree (wording)."
+  ],
+  [
+   "quant-ph/0507086",
+   "MOOT",
+   "Agree (wording)."
+  ],
+  [
+   "1603.05705",
+   "MOOT",
+   "Agree: 'evidence against local-realist theories of nature'."
+  ],
+  [
+   "quant-ph/0007106",
+   "MOOT",
+   "Agree: 'nonlocal nature of a single particle'."
+  ],
+  [
+   "quant-ph/0007008",
+   "CONDITIONAL",
+   "Disagree: the speed-of-influence bound presupposes a preferred-frame influence model; CONDITIONAL rather than MOOT."
+  ],
+  [
+   "quant-ph/9611011",
+   "MOOT",
+   "Agree."
+  ],
+  [
+   "quant-ph/0607057",
+   "MOOT",
+   "Agree, borderline: argues Bell needs only locality; implicitly single-outcome."
+  ],
+  [
+   "1807.05375",
+   "MOOT",
+   "Agree: 'rule out local realism and justify the presence of quantum nonlocality'."
+  ]
+ ]
+}

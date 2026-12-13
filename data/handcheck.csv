@@ -1,0 +1,111 @@
+arxiv_id,sample,llm_verdict,hand_verdict,agree,note
+hep-th/9906226,random_llm,NOT_MOOT,NOT_MOOT,yes,
+1002.1547,random_llm,NOT_MOOT,NOT_MOOT,yes,
+1204.3320,random_llm,NOT_MOOT,NOT_MOOT,yes,
+quant-ph/9807055,random_llm,NOT_MOOT,NOT_MOOT,yes,
+hep-th/9606183,random_llm,NOT_MOOT,NOT_MOOT,yes,
+quant-ph/0509019,random_llm,NOT_MOOT,NOT_MOOT,yes,
+hep-th/0110294,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2607.24451,random_llm,NOT_MOOT,NOT_MOOT,yes,
+quant-ph/9812029,random_llm,NOT_MOOT,NOT_MOOT,yes,
+0911.0770,random_llm,NOT_MOOT,NOT_MOOT,yes,Borderline: 'impossibility of local elements of reality' uses local realism in the LHV sense; NOT_MOOT acceptable.
+2112.15503,random_llm,NOT_MOOT,NOT_MOOT,yes,
+hep-th/9712210,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2509.25980,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2109.12438,random_llm,NOT_MOOT,NOT_MOOT,yes,
+hep-th/9506166,random_llm,NOT_MOOT,NOT_MOOT,yes,
+quant-ph/0006005,random_llm,NOT_MOOT,NOT_MOOT,yes,
+hep-th/0004128,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2405.08775,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2406.16047,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2209.08491,random_llm,NOT_MOOT,NOT_MOOT,yes,
+hep-th/9603006,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2005.00859,random_llm,MOOT,MOOT,yes,
+1505.05833,random_llm,NOT_MOOT,NOT_MOOT,yes,
+quant-ph/0205013,random_llm,NOT_MOOT,NOT_MOOT,yes,
+quant-ph/9804005,random_llm,MOOT,MOOT,yes,
+quant-ph/0112124,random_llm,NOT_MOOT,NOT_MOOT,yes,
+gr-qc/0001010,random_llm,NOT_MOOT,NOT_MOOT,yes,
+hep-th/0205256,random_llm,NOT_MOOT,NOT_MOOT,yes,
+quant-ph/9511029,random_llm,CONDITIONAL,CONDITIONAL,yes,
+2604.07451,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2007.09259,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2501.04078,random_llm,NOT_MOOT,NOT_MOOT,yes,
+hep-th/9801138,random_llm,NOT_MOOT,NOT_MOOT,yes,
+quant-ph/0401052,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2601.06104,random_llm,NOT_MOOT,NOT_MOOT,yes,
+quant-ph/0301098,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2208.01225,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2503.21519,random_llm,NOT_MOOT,NOT_MOOT,yes,
+hep-th/0003005,random_llm,NOT_MOOT,NOT_MOOT,yes,Borderline: nonlocality attributed to hidden-variable theories; NOT_MOOT or CONDITIONAL.
+1009.0490,random_llm,NOT_MOOT,NOT_MOOT,yes,
+1704.04444,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2609.16975,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2405.01528,random_llm,NOT_MOOT,NOT_MOOT,yes,
+quant-ph/0311182,random_llm,NOT_MOOT,NOT_MOOT,yes,Borderline: title says 'do not allow local realistic description' (LHV sense); NOT_MOOT acceptable.
+quant-ph/0205099,random_llm,NOT_MOOT,NOT_MOOT,yes,
+2508.03106,random_llm,NOT_MOOT,NOT_MOOT,yes,
+0907.0176,random_llm,NOT_MOOT,NOT_MOOT,yes,
+quant-ph/9708040,random_llm,NOT_MOOT,NOT_MOOT,yes,
+1001.5057,random_llm,NOT_MOOT,NOT_MOOT,yes,
+1401.4895,random_llm,NOT_MOOT,NOT_MOOT,yes,
+1311.5702,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2510.07247,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2512.09699,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2409.00865,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1801.07643,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2411.03439,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1208.4526,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1208.2706,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1308.3930,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2605.17752,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2602.12588,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2209.09065,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2002.09156,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2604.00741,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2609.13106,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1006.2046,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2306.03487,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1509.08612,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2606.22196,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1104.0091,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1810.10234,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1807.01992,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2409.08198,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2607.02039,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2412.10963,random_rule,NOT_MOOT,NOT_MOOT,yes,
+quant-ph/0608004,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2502.14781,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1311.1643,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2605.01375,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2512.20512,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2305.00370,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1803.00141,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1208.6222,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1811.10442,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2505.16457,random_rule,NOT_MOOT,NOT_MOOT,yes,
+0808.3179,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1301.4471,random_rule,NOT_MOOT,NOT_MOOT,yes,
+quant-ph/0302026,random_rule,NOT_MOOT,NOT_MOOT,yes,
+2209.12925,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1709.05922,random_rule,NOT_MOOT,NOT_MOOT,yes,
+1511.03190,top_cited_moot,MOOT,MOOT,yes,Agree (wording: 'local realism' used in Bell's LHV sense; data stand).
+1511.03189,top_cited_moot,MOOT,MOOT,yes,Agree (wording: rejects 'local realism'; data stand).
+1611.04604,top_cited_moot,MOOT,MOOT,yes,Agree (wording).
+0811.3129,top_cited_moot,MOOT,MOOT,yes,Agree (wording).
+0704.2529,top_cited_moot,MOOT,MOOT,yes,Agree: 'local realistic theories untenable' is the inference the lens undercuts.
+1805.04431,top_cited_moot,MOOT,MOOT,yes,Agree (wording).
+1611.06985,top_cited_moot,MOOT,MOOT,yes,Agree: restates Bell's theorem as excluding all local-realist theories.
+quant-ph/0302137,top_cited_moot,MOOT,MOOT,yes,Agree (wording).
+1808.05966,top_cited_moot,MOOT,MOOT,yes,"Agree, borderline: constrains local-realist freedom-of-choice models."
+1508.05949,top_cited_moot,MOOT,NOT_MOOT,no,Disagree: 'rules out large classes of local realist theories' is consistent with the lens (only LHV class excluded).
+1412.7790,top_cited_moot,MOOT,MOOT,yes,Agree: 'verify Einstein's spooky action'.
+1209.4191,top_cited_moot,MOOT,MOOT,yes,Agree: 'manifest the non-locality of quantum mechanics in spacetime'.
+quant-ph/0502085,top_cited_moot,MOOT,MOOT,yes,Agree (wording).
+quant-ph/0507086,top_cited_moot,MOOT,MOOT,yes,Agree (wording).
+1603.05705,top_cited_moot,MOOT,MOOT,yes,Agree: 'evidence against local-realist theories of nature'.
+quant-ph/0007106,top_cited_moot,MOOT,MOOT,yes,Agree: 'nonlocal nature of a single particle'.
+quant-ph/0007008,top_cited_moot,MOOT,CONDITIONAL,no,Disagree: the speed-of-influence bound presupposes a preferred-frame influence model; CONDITIONAL rather than MOOT.
+quant-ph/9611011,top_cited_moot,MOOT,MOOT,yes,Agree.
+quant-ph/0607057,top_cited_moot,MOOT,MOOT,yes,"Agree, borderline: argues Bell needs only locality; implicitly single-outcome."
+1807.05375,top_cited_moot,MOOT,MOOT,yes,Agree: 'rule out local realism and justify the presence of quantum nonlocality'.
