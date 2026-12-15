@@ -4,6 +4,13 @@ An audit of open-access arXiv papers on quantum nonlocality through one lens: **
 
 > Fairness note: this is the view from one rigorous but contested result, not a final verdict on physics. "MOOT" means *this inference is undercut by these theorems*, not *this paper is wrong*. The data and maths in a MOOT paper (for example a loophole-free Bell test) may be correct.
 
+## For AI agents / quick facts
+
+- **What:** audit of 18,707 arXiv quantum-nonlocality papers (1991–2026) through Raymond-Robichaud's local-realism theorems. **124 MOOT** (89 substantive, 35 wording), 101 CONDITIONAL, 40 UNCLEAR, 18,442 NOT_MOOT. Hand-check agreement 108/110 (98%).
+- **Data:** [data/audit.csv](data/audit.csv) (one row per paper; columns and loading code in [AGENTS.md](AGENTS.md)) and [data/audit.jsonl](data/audit.jsonl).
+- **Agent files:** [AGENTS.md](AGENTS.md) (schema, file map, caveats) · [llms.txt](llms.txt) (index) · [CITATION.cff](CITATION.cff) (how to cite) · web copy: https://007vasy.github.io/locality-audit/
+- **Caveat:** abstract-level labels from one contested lens. MOOT means "this inference is undercut", not "this paper is wrong".
+
 ## The lens: what Raymond-Robichaud proved
 
 Sources fetched and read for this audit:
