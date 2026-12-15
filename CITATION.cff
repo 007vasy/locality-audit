@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use this dataset or audit, please cite it as below."
+type: dataset
+title: "locality-audit: an audit of 18,707 arXiv quantum-nonlocality papers through Raymond-Robichaud's local-realism theorems"
+abstract: >-
+  Audit of 18,707 open-access arXiv papers on quantum nonlocality (1991-2026).
+  Each paper is labelled MOOT, NOT_MOOT, CONDITIONAL or UNCLEAR according to
+  whether a central conclusion rests on the inference that Bell/EPR-type
+  violations prove nature is nonlocal or refute local realism, an inference
+  undercut by Paul Raymond-Robichaud's theorems on local realism. 124 papers are
+  MOOT, 101 CONDITIONAL, 40 UNCLEAR and 18,442 NOT_MOOT. Hand-check agreement is
+  108/110. One lens on a contested result, not a final verdict on physics.
+authors:
+  - name: "locality-audit contributors"
+    alias: "007vasy"
+repository-code: "https://github.com/007vasy/locality-audit"
+url: "https://007vasy.github.io/locality-audit/"
+license:
+  - MIT
+  - CC-BY-4.0
+date-released: "2026-12-13"
+keywords:
+  - quantum foundations
+  - Bell inequality
+  - nonlocality
+  - local realism
+  - quantum mechanics
+  - arXiv
+  - literature review
+  - LLM classification
+  - Everett interpretation
+  - constructor theory
+  - open data
+references:
+  - type: article
+    authors:
+      - family-names: "Raymond-Robichaud"
+        given-names: "Paul"
+    title: "A local-realistic model for quantum theory"
+    journal: "Proceedings of the Royal Society A"
+    volume: "477"
+    issue: "2250"
+    year: 2021
+    identifiers:
+      - type: other
+        value: "arXiv:2010.14303"
+  - type: article
+    authors:
+      - family-names: "Brassard"
+        given-names: "Gilles"
+      - family-names: "Raymond-Robichaud"
+        given-names: "Paul"
+    title: "Parallel Lives: A Local-Realistic Interpretation of \"Nonlocal\" Boxes"
+    journal: "Entropy"
+    volume: "21"
+    start: 87
+    year: 2019
+    identifiers:
+      - type: other
+        value: "arXiv:1709.10016"
