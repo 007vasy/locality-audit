@@ -1,0 +1,42 @@
+{
+  "title": "locality-audit: an audit of 18,707 arXiv quantum-nonlocality papers through Raymond-Robichaud's local-realism theorems",
+  "upload_type": "dataset",
+  "description": "<p>Audit of 18,707 open-access arXiv papers on quantum nonlocality (1991-2026). Each paper is labelled MOOT, NOT_MOOT, CONDITIONAL or UNCLEAR according to whether a central conclusion rests on the inference that Bell/EPR-type violations prove nature is nonlocal or refute local realism, an inference undercut by Paul Raymond-Robichaud's theorems on local realism.</p><p>Result: 124 MOOT, 101 CONDITIONAL, 40 UNCLEAR and 18,442 NOT_MOOT. Hand-check agreement is 108/110. This is one lens on a contested result, not a final verdict on physics. Includes open data (CSV/JSONL), the rubric, prompts and code.</p>",
+  "creators": [
+    {
+      "name": "locality-audit contributors"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "quantum foundations",
+    "Bell inequality",
+    "nonlocality",
+    "local realism",
+    "quantum mechanics",
+    "arXiv",
+    "literature review",
+    "LLM classification",
+    "Everett interpretation",
+    "constructor theory",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/007vasy/locality-audit",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2010.14303",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1709.10016",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
