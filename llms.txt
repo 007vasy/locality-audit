@@ -1,0 +1,28 @@
+# locality-audit
+
+> Open dataset and audit of 18,707 arXiv quantum-nonlocality papers (1991–2026), classified by whether a central conclusion rests on the inference "Bell/EPR-type violations prove nature is nonlocal or refute local realism". That inference is undercut by Paul Raymond-Robichaud's theorems on local realism. Each paper is labelled MOOT, NOT_MOOT, CONDITIONAL or UNCLEAR. Result: 124 MOOT (89 substantive, 35 wording), 101 CONDITIONAL, 40 UNCLEAR, 18,442 NOT_MOOT. Hand-check agreement 108/110 (98%). Verdicts are one lens on a contested result, not a final verdict on physics; MOOT means "this inference is undercut", not "this paper is wrong". Abstract-level only.
+
+Start with AGENTS.md: it has the schema, how to load the data and the caveats.
+
+## Core docs
+- [AGENTS.md](https://github.com/007vasy/locality-audit/blob/main/AGENTS.md): quick facts, file map, CSV schema, caveats, citation
+- [README.md](https://github.com/007vasy/locality-audit/blob/main/README.md): lens, method, results, limits, reproduction
+- [rubric.md](https://github.com/007vasy/locality-audit/blob/main/rubric.md): full classification rubric
+- [CITATION.cff](https://github.com/007vasy/locality-audit/blob/main/CITATION.cff): citation metadata
+
+## Data (machine-readable)
+- [data/audit.csv](https://github.com/007vasy/locality-audit/raw/main/data/audit.csv): one row per paper, 18,707 rows (raw file)
+- [data/audit.jsonl](https://github.com/007vasy/locality-audit/raw/main/data/audit.jsonl): same rows as JSON lines
+- [data/handcheck.csv](https://github.com/007vasy/locality-audit/raw/main/data/handcheck.csv): 110 hand-checked labels
+- [data/stats.json](https://github.com/007vasy/locality-audit/raw/main/data/stats.json): headline counts
+
+## Verdict lists (human-readable)
+- [MOOT.md](https://github.com/007vasy/locality-audit/blob/main/MOOT.md): 124 papers, sorted by citations
+- [CONDITIONAL.md](https://github.com/007vasy/locality-audit/blob/main/CONDITIONAL.md): 101 papers
+- [UNCLEAR.md](https://github.com/007vasy/locality-audit/blob/main/UNCLEAR.md): 40 papers
+
+## Optional
+- [NOT_MOOT.md](https://github.com/007vasy/locality-audit/blob/main/NOT_MOOT.md): LLM-judged NOT_MOOT papers (large file, 1.4 MB); rule-cleared papers are in the CSV only
+- [prompts/classify_prompt.txt](https://github.com/007vasy/locality-audit/blob/main/prompts/classify_prompt.txt): the classification prompt
+- [src/](https://github.com/007vasy/locality-audit/tree/main/src): harvest, prefilter, classify, citations, handcheck and build scripts
+- [Project page](https://007vasy.github.io/locality-audit/): GitHub Pages mirror of this repository
